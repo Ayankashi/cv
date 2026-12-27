@@ -1,0 +1,1 @@
+{"name":"aks-portfolio-v7","private":true,"scripts":{"build:utilities":"node build-tailwind.cjs"},"devDependencies":{"tailwindcss":"4.1.10"}}
